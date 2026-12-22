@@ -51,6 +51,7 @@ I'm a Computer Science and Engineering graduate from **Eastern University, Bangl
 Deep learning-based classification of Bangladeshi medicinal plants using CNN-based transfer learning models and Vision Transformer (ViT).
 
 **Best Accuracy: 99.90%**
+[View Repository](https://github.com/nabil-hasan19/medicinal-plant-classification).
 
 ### 📝 Blog Management System
 
