@@ -18,7 +18,6 @@ I'm a Computer Science and Engineering graduate from **Eastern University, Bangl
 - 🤖 Interested in Artificial Intelligence, Deep Learning and Computer Vision.
 - 🌱 Currently exploring Go and modern backend technologies.
 - 🔬 Completed research on Bangladeshi Medicinal Plant Classification using CNN and Vision Transformer models.
-- 🎯 My goal is to become a skilled Software Engineer and contribute to impactful projects.
 
 ---
 
